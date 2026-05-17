@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réservation — 24 Signature Restaurant Kinshasa</title>
+  <meta name="description" content="Réservez votre table au 24 Signature, restaurant premium de Kinshasa.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-loader"><div class="loader-logo"><div class="sun"><i class="fa-solid fa-sun"></i></div><h2>24 Signature</h2><p>Réservation</p></div></div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo"><span class="sun"><i class="fa-solid fa-sun"></i></span><span>24 Signature</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li><li><a href="menu.html">La Carte</a></li>
+    <li><a href="about.html">Notre Histoire</a></li><li><a href="gallery.html">Galerie</a></li>
+    <li><a href="events.html">Événements</a></li><li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta"><a href="reservation.html">Réserver</a></div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Accueil</a><a href="menu.html">La Carte</a><a href="about.html">Notre Histoire</a>
+  <a href="gallery.html">Galerie</a><a href="events.html">Événements</a><a href="contact.html">Contact</a>
+  <a href="reservation.html" style="color:var(--gold);">Réserver</a>
+</div>
+
+<header class="page-header">
+  <div class="page-header-content">
+    <h1>Réserver une Table</h1>
+    <div class="breadcrumb"><a href="index.html">Accueil</a> / Réservation</div>
+  </div>
+</header>
+
+<section class="section-dark">
+  <div class="reservation-grid">
+    <div class="reservation-info reveal">
+      <div class="section-badge" style="color:var(--gold-light);">Réservation</div>
+      <h3>Vivez une Expérience Culinaire d'Exception</h3>
+      <p>Réservez votre table au 24 Signature et laissez-vous transporter dans un univers de saveurs, d'élégance et de raffinement.</p>
+
+      <div class="reservation-detail">
+        <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+        <span>Lingwala, près du Saut-de-mouton d'Assanèf, Kinshasa</span>
+      </div>
+      <div class="reservation-detail">
+        <span class="icon"><i class="fa-solid fa-phone"></i></span>
+        <span>+243 961 030 249 / +243 838 876 691</span>
+      </div>
+      <div class="reservation-detail">
+        <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+        <span>24Signaturerdc@gmail.com</span>
+      </div>
+      <div class="reservation-detail">
+        <span class="icon"><i class="fa-regular fa-clock"></i></span>
+        <span>Lun-Ven: 11h-23h | Sam: 10h-00h | Dim: 10h-22h</span>
+      </div>
+
+      <div style="margin-top:2rem; padding:1.5rem; border:1px solid rgba(201,168,76,0.3);">
+        <p style="color:var(--gold-light); font-family:var(--font-ui); font-size:0.7rem; letter-spacing:2px; text-transform:uppercase; margin-bottom:0.5rem;">Réservation par WhatsApp</p>
+        <p style="color:rgba(255,255,255,0.7); font-size:0.9rem;">Vous pouvez aussi nous contacter directement via WhatsApp pour une réservation rapide.</p>
+        <a href="https://wa.me/243961030249" class="btn-primary" style="margin-top:1rem; display:inline-flex; align-items:center; gap:0.5rem;"><i class="fa-brands fa-whatsapp"></i> WhatsApp Direct</a>
+      </div>
+    </div>
+
+    <div class="reservation-form reveal">
+      <h3 style="font-family:var(--font-display); color:var(--white); font-size:1.4rem; margin-bottom:1.5rem;">Formulaire de Réservation</h3>
+      <form id="reservationForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-name">Nom complet</label>
+            <input type="text" id="res-name" name="name" required placeholder="Votre nom">
+          </div>
+          <div class="form-group">
+            <label for="res-email">Email</label>
+            <input type="email" id="res-email" name="email" required placeholder="votre@email.com">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="res-time">Heure</label>
+            <select id="res-time" name="time" required>
+              <option value="">Sélectionner</option>
+              <option value="11:00">11:00</option><option value="11:30">11:30</option>
+              <option value="12:00">12:00</option><option value="12:30">12:30</option>
+              <option value="13:00">13:00</option><option value="13:30">13:30</option>
+              <option value="14:00">14:00</option><option value="18:00">18:00</option>
+              <option value="18:30">18:30</option><option value="19:00">19:00</option>
+              <option value="19:30">19:30</option><option value="20:00">20:00</option>
+              <option value="20:30">20:30</option><option value="21:00">21:00</option>
+              <option value="21:30">21:30</option><option value="22:00">22:00</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-guests">Nombre de personnes</label>
+            <select id="res-guests" name="guests" required>
+              <option value="1">1 personne</option><option value="2" selected>2 personnes</option>
+              <option value="3">3 personnes</option><option value="4">4 personnes</option>
+              <option value="5">5 personnes</option><option value="6">6 personnes</option>
+              <option value="7">7 personnes</option><option value="8">8 personnes</option>
+              <option value="10+">10+ personnes</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="res-occasion">Occasion</label>
+            <select id="res-occasion" name="occasion">
+              <option value="casual">Dîner Casual</option>
+              <option value="romantic">Dîner Romantique</option>
+              <option value="business">Dîner d'Affaires</option>
+              <option value="birthday">Anniversaire</option>
+              <option value="celebration">Célébration</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="res-message">Demandes spéciales</label>
+          <textarea id="res-message" name="message" rows="3" placeholder="Allergies, préférences, demandes particulières..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit"><i class="fa-brands fa-whatsapp" style="margin-right:0.5rem;"></i>Confirmer via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo"><i class="fa-solid fa-sun" style="color:var(--gold);"></i> <span class="gold">24</span> Signature</div><p>Le Luxe de Bien Manger.</p>
+      <div class="footer-social"><a href="https://instagram.com/24signaturerdc" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://facebook.com/24signaturerdc" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://tiktok.com/@24signaturerdc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a></div></div>
+    <div><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="menu.html">La Carte</a></li><li><a href="about.html">Notre Histoire</a></li></ul></div>
+    <div><h4>Horaires</h4><ul><li><a href="#">Lun-Ven : 11h-23h</a></li><li><a href="#">Sam : 10h-00h</a></li><li><a href="#">Dim : 10h-22h</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+243961030249"><i class="fa-solid fa-phone" style="margin-right:0.5rem; font-size:0.75rem;"></i>+243 961 030 249</a></li><li><a href="mailto:24Signaturerdc@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:0.5rem; font-size:0.75rem;"></i>24Signaturerdc@gmail.com</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>&copy; 2026 24 Signature.</span><span>Conçu avec <i class="fa-solid fa-heart" style="color:var(--gold);"></i> à Kinshasa</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

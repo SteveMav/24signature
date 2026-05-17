@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>24 Signature — Le Luxe de Bien Manger | Restaurant Kinshasa</title>
+  <meta name="description" content="24 Signature, restaurant haut de gamme à Kinshasa. Cuisine internationale raffinée, ambiance chic et service d'exception. Votre nouvelle escale obligatoire à Lingwala.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="page-loader">
+  <div class="loader-logo">
+    <div class="sun"><i class="fa-solid fa-sun"></i></div>
+    <h2>24 Signature</h2>
+    <p>Le Luxe de Bien Manger</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo">
+    <span class="sun"><i class="fa-solid fa-sun"></i></span>
+    <span>24 Signature</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Accueil</a></li>
+    <li><a href="menu.html">La Carte</a></li>
+    <li><a href="about.html">Notre Histoire</a></li>
+    <li><a href="gallery.html">Galerie</a></li>
+    <li><a href="events.html">Événements</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta">
+    <a href="reservation.html">Réserver</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Accueil</a>
+  <a href="menu.html">La Carte</a>
+  <a href="about.html">Notre Histoire</a>
+  <a href="gallery.html">Galerie</a>
+  <a href="events.html">Événements</a>
+  <a href="contact.html">Contact</a>
+  <a href="reservation.html" style="color: var(--gold);">Réserver</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg" style="background-image: url('images/hero.png');"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Restaurant Gastronomique — Kinshasa</div>
+    <h1>Le Luxe de<br><em>Bien Manger</em></h1>
+    <p class="hero-tagline">Votre nouvelle escale obligatoire au cœur de Lingwala. Une expérience culinaire internationale d'exception.</p>
+    <div class="hero-buttons">
+      <a href="reservation.html" class="btn-primary">Réserver une Table</a>
+      <a href="menu.html" class="btn-secondary">Découvrir la Carte</a>
+    </div>
+  </div>
+  <a href="#about" class="hero-scroll">
+    <span>Découvrir</span>
+    <div class="line"></div>
+  </a>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section id="about" style="padding: 6rem 3rem;">
+  <div class="about-grid">
+    <div class="about-image reveal">
+      <div class="about-image-accent"></div>
+      <img src="images/interior-lounge.png" alt="Intérieur 24 Signature">
+    </div>
+    <div class="about-text reveal">
+      <div class="section-badge">Notre Philosophie</div>
+      <h3>Un Art de Vivre, une Signature Unique</h3>
+      <p>Bienvenue au <strong>24 Signature</strong>, le nouveau joyau gastronomique de Kinshasa. Niché au cœur de Lingwala, notre restaurant incarne l'élégance contemporaine et la passion culinaire.</p>
+      <p>Sous la direction de <strong>Madame Elzah</strong>, CEO visionnaire, et la créativité du <strong>Chef Papi</strong>, formé en Afrique du Sud, chaque assiette raconte une histoire d'excellence et d'innovation.</p>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+          <h4>Cuisine Internationale</h4>
+          <p>Saveurs du monde entier</p>
+        </div>
+        <div class="about-feature">
+          <div class="icon"><i class="fa-solid fa-concierge-bell"></i></div>
+          <h4>Service Premium</h4>
+          <p>Attention aux détails</p>
+        </div>
+        <div class="about-feature">
+          <div class="icon"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+          <h4>Bar & Cocktails</h4>
+          <p>Créations signature</p>
+        </div>
+        <div class="about-feature">
+          <div class="icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h4>Événements</h4>
+          <p>Espaces privatifs</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU HIGHLIGHT -->
+<section class="section-dark">
+  <div class="section-header reveal">
+    <div class="section-badge">Notre Carte</div>
+    <h2 class="section-title">Les Créations du <em>Chef Papi</em></h2>
+    <div class="section-line"></div>
+    <p class="section-desc">Un voyage gastronomique à travers les saveurs du monde, sublimé par l'art culinaire africain.</p>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card reveal" data-category="entrees">
+      <div class="menu-card-overflow"><img src="images/dish-appetizer.png" alt="Entrée signature" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Tartare de Thon Signature <span class="price">$28</span></h4>
+        <p>Mousse d'avocat, chips de plantain croustillantes, réduction de fruit de la passion</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-main.png" alt="Plat principal" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Filet de Bœuf Premium <span class="price">$45</span></h4>
+        <p>Jus de truffe, légumes rôtis de saison, feuille d'or</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="desserts">
+      <div class="menu-card-overflow"><img src="images/dish-dessert.png" alt="Dessert" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Fondant au Chocolat 24K <span class="price">$18</span></h4>
+        <p>Cœur coulant, glace vanille bourbon, coulis de framboise</p>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:3rem;" class="reveal">
+    <a href="menu.html" class="btn-primary">Voir la Carte Complète</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="counters" style="background: var(--white);">
+  <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:2rem; max-width:1000px; margin:0 auto; text-align:center;">
+    <div class="reveal">
+      <div class="counter" data-target="24" style="font-family:var(--font-display); font-size:3rem; color:var(--gold-dark);">0</div>
+      <p style="font-family:var(--font-ui); font-size:0.75rem; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted);">Spécialités Signature</p>
+    </div>
+    <div class="reveal">
+      <div class="counter" data-target="3" style="font-family:var(--font-display); font-size:3rem; color:var(--gold-dark);">0</div>
+      <p style="font-family:var(--font-ui); font-size:0.75rem; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted);">Espaces Privatifs</p>
+    </div>
+    <div class="reveal">
+      <div class="counter" data-target="50" style="font-family:var(--font-display); font-size:3rem; color:var(--gold-dark);">0</div>
+      <p style="font-family:var(--font-ui); font-size:0.75rem; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted);">Cocktails & Vins</p>
+    </div>
+    <div class="reveal">
+      <div class="counter" data-target="100" style="font-family:var(--font-display); font-size:3rem; color:var(--gold-dark);">0</div>
+      <p style="font-family:var(--font-ui); font-size:0.75rem; letter-spacing:3px; text-transform:uppercase; color:var(--text-muted);">Places Assises</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHEF -->
+<section>
+  <div class="chef-grid">
+    <img src="images/chef.png" alt="Chef Papi" class="chef-img reveal">
+    <div class="chef-text reveal">
+      <div class="section-badge">Notre Chef</div>
+      <h2 class="section-title" style="text-align:left;">L'Artisan derrière <em>chaque assiette</em></h2>
+      <div class="section-line" style="margin:1.5rem 0;"></div>
+      <blockquote>« Ma cuisine est un pont entre l'Afrique et le monde. Chaque plat est une invitation au voyage, préparé avec passion et les meilleurs ingrédients. »</blockquote>
+      <p class="chef-name">Chef Papi</p>
+      <p class="chef-role">Directeur Culinaire — 24 Signature</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="background: var(--white);">
+  <div class="section-header reveal">
+    <div class="section-badge">Témoignages</div>
+    <h2 class="section-title">Ce que disent <em>nos invités</em></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="testimonials-slider reveal">
+    <div class="testimonial active">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <blockquote>« Une expérience gastronomique incroyable ! L'ambiance est chic, le service impeccable et les plats d'une qualité exceptionnelle. Le 24 Signature est sans aucun doute la meilleure adresse de Kinshasa. »</blockquote>
+      <div class="author">Patrick M. — Ambassadeur</div>
+    </div>
+    <div class="testimonial">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <blockquote>« Un cadre magnifique avec une décoration raffinée. Le Chef Papi nous a régalés avec des saveurs sublimes. C'est le restaurant qu'il manquait à notre belle ville. »</blockquote>
+      <div class="author">Sarah K. — Entrepreneuse</div>
+    </div>
+    <div class="testimonial">
+      <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+      <blockquote>« Nous avons organisé notre dîner d'entreprise au 24 Signature. L'espace privé est parfait, le menu personnalisé était exquis. Une soirée mémorable ! »</blockquote>
+      <div class="author">Jean-Claude B. — Directeur Général</div>
+    </div>
+  </div>
+  <div class="slider-dots">
+    <button class="slider-dot active" aria-label="Témoignage 1"></button>
+    <button class="slider-dot" aria-label="Témoignage 2"></button>
+    <button class="slider-dot" aria-label="Témoignage 3"></button>
+  </div>
+</section>
+
+<!-- CTA RESERVATION -->
+<section class="section-dark" style="text-align:center;">
+  <div class="reveal">
+    <div class="section-badge">Réservation</div>
+    <h2 class="section-title" style="color:var(--white);">Vivez l'expérience <em>24 Signature</em></h2>
+    <div class="section-line"></div>
+    <p class="section-desc" style="color:rgba(255,255,255,0.7);">Réservez votre table et laissez-vous transporter dans un univers de saveurs et d'élégance.</p>
+    <div style="margin-top:2rem; display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+      <a href="reservation.html" class="btn-primary">Réserver Maintenant</a>
+      <a href="tel:+243961030249" class="btn-secondary"><i class="fa-solid fa-phone" style="margin-right:0.5rem;"></i>+243 961 030 249</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><i class="fa-solid fa-sun" style="color:var(--gold);"></i> <span class="gold">24</span> Signature</div>
+      <p>Le Luxe de Bien Manger. Votre nouvelle escale obligatoire au cœur de Kinshasa.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/24signaturerdc" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com/24signaturerdc" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://tiktok.com/@24signaturerdc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="menu.html">La Carte</a></li>
+        <li><a href="about.html">Notre Histoire</a></li>
+        <li><a href="gallery.html">Galerie</a></li>
+        <li><a href="events.html">Événements</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Horaires</h4>
+      <ul>
+        <li><a href="#">Lun - Ven : 11h - 23h</a></li>
+        <li><a href="#">Samedi : 10h - 00h</a></li>
+        <li><a href="#">Dimanche : 10h - 22h</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+243961030249"><i class="fa-solid fa-phone" style="margin-right:0.5rem; font-size:0.75rem;"></i>+243 961 030 249</a></li>
+        <li><a href="tel:+243838876691"><i class="fa-solid fa-phone" style="margin-right:0.5rem; font-size:0.75rem;"></i>+243 838 876 691</a></li>
+        <li><a href="mailto:24Signaturerdc@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:0.5rem; font-size:0.75rem;"></i>24Signaturerdc@gmail.com</a></li>
+        <li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:0.5rem; font-size:0.75rem;"></i>Lingwala, Kinshasa, RDC</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 24 Signature. Tous droits réservés.</span>
+    <span>Conçu avec <i class="fa-solid fa-heart" style="color:var(--gold);"></i> à Kinshasa</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

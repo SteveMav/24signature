@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carte — 24 Signature Restaurant Kinshasa</title>
+  <meta name="description" content="Découvrez la carte du 24 Signature : entrées raffinées, plats internationaux, desserts d'exception et cocktails signature. Cuisine du Chef Papi à Kinshasa.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page-loader"><div class="loader-logo"><div class="sun"><i class="fa-solid fa-sun"></i></div><h2>24 Signature</h2><p>La Carte</p></div></div>
+
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo"><span class="sun"><i class="fa-solid fa-sun"></i></span><span>24 Signature</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="menu.html">La Carte</a></li>
+    <li><a href="about.html">Notre Histoire</a></li>
+    <li><a href="gallery.html">Galerie</a></li>
+    <li><a href="events.html">Événements</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-cta"><a href="reservation.html">Réserver</a></div>
+  <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Accueil</a><a href="menu.html">La Carte</a><a href="about.html">Notre Histoire</a>
+  <a href="gallery.html">Galerie</a><a href="events.html">Événements</a><a href="contact.html">Contact</a>
+  <a href="reservation.html" style="color:var(--gold);">Réserver</a>
+</div>
+
+<header class="page-header">
+  <div class="page-header-content">
+    <h1>La Carte</h1>
+    <div class="breadcrumb"><a href="index.html">Accueil</a> / La Carte</div>
+  </div>
+</header>
+
+<section class="section-dark">
+  <div class="section-header reveal">
+    <div class="section-badge">Gastronomie</div>
+    <h2 class="section-title">Nos <em>Créations Culinaires</em></h2>
+    <div class="section-line"></div>
+    <p class="section-desc">Chaque plat est une œuvre d'art composée avec les ingrédients les plus fins.</p>
+  </div>
+
+  <div class="menu-tabs reveal">
+    <button class="menu-tab active" data-category="all">Tout</button>
+    <button class="menu-tab" data-category="entrees">Entrées</button>
+    <button class="menu-tab" data-category="plats">Plats</button>
+    <button class="menu-tab" data-category="desserts">Desserts</button>
+    <button class="menu-tab" data-category="boissons">Boissons</button>
+  </div>
+
+  <div class="menu-grid">
+    <div class="menu-card reveal" data-category="entrees">
+      <div class="menu-card-overflow"><img src="images/dish-appetizer.png" alt="Tartare de Thon" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Tartare de Thon Signature <span class="price">$28</span></h4>
+        <p>Mousse d'avocat, chips de plantain, réduction passion</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="entrees">
+      <div class="menu-card-overflow"><img src="images/dish-signature.png" alt="Crevettes" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Crevettes Géantes Grillées <span class="price">$32</span></h4>
+        <p>Beurre d'ail et herbes, citron confit, salade de roquette</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="entrees">
+      <div class="menu-card-overflow"><img src="images/dish-appetizer.png" alt="Soupe" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Velouté de Champignons <span class="price">$18</span></h4>
+        <p>Crème de truffe, croutons dorés, huile de noisette</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-main.png" alt="Filet de Bœuf" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Filet de Bœuf Premium <span class="price">$45</span></h4>
+        <p>Jus de truffe, légumes rôtis, feuille d'or</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-signature.png" alt="Homard" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Homard Grillé au Safran <span class="price">$55</span></h4>
+        <p>Risotto crémeux, sauce safranée, microgreens</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-main.png" alt="Carré d'Agneau" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Carré d'Agneau Rôti <span class="price">$42</span></h4>
+        <p>Croûte d'herbes, jus corsé, gratin dauphinois</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-signature.png" alt="Saumon" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Pavé de Saumon Mi-Cuit <span class="price">$38</span></h4>
+        <p>Purée de patate douce, sauce vierge, asperges vertes</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="plats">
+      <div class="menu-card-overflow"><img src="images/dish-main.png" alt="Poulet" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Suprême de Poulet Fermier <span class="price">$32</span></h4>
+        <p>Mousseline de céleri, sauce morilles, légumes glacés</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="desserts">
+      <div class="menu-card-overflow"><img src="images/dish-dessert.png" alt="Fondant" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Fondant Chocolat 24K <span class="price">$18</span></h4>
+        <p>Cœur coulant, glace vanille bourbon, coulis framboise</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="desserts">
+      <div class="menu-card-overflow"><img src="images/dish-dessert.png" alt="Crème brûlée" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Crème Brûlée à la Vanille <span class="price">$15</span></h4>
+        <p>Vanille de Madagascar, tuile croustillante</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="desserts">
+      <div class="menu-card-overflow"><img src="images/dish-dessert.png" alt="Tarte" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Tarte Tatin Revisitée <span class="price">$16</span></h4>
+        <p>Pommes caramélisées, pâte feuilletée, crème Chantilly</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="boissons">
+      <div class="menu-card-overflow"><img src="images/cocktail.png" alt="Cocktail" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Cocktail Signature 24 <span class="price">$16</span></h4>
+        <p>Rhum ambré, passion, gingembre, champagne</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="boissons">
+      <div class="menu-card-overflow"><img src="images/cocktail.png" alt="Mojito" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Mojito Royal <span class="price">$14</span></h4>
+        <p>Rhum blanc, menthe fraîche, citron vert, prosecco</p>
+      </div>
+    </div>
+    <div class="menu-card reveal" data-category="boissons">
+      <div class="menu-card-overflow"><img src="images/cocktail.png" alt="Vin" class="menu-card-img"></div>
+      <div class="menu-card-body">
+        <h4>Sélection de Vins <span class="price">$12+</span></h4>
+        <p>Carte de vins français, sud-africains et italiens</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="text-align:center; background:var(--cream);">
+  <div class="reveal">
+    <div class="section-badge">Allergènes & Régimes</div>
+    <h2 class="section-title">Des Plats pour <em>Chacun</em></h2>
+    <div class="section-line"></div>
+    <p class="section-desc">Informez notre équipe de vos allergies ou préférences alimentaires. Notre Chef s'adapte avec plaisir à vos besoins.</p>
+    <div style="margin-top:2rem;"><a href="reservation.html" class="btn-primary" style="background:var(--green-dark); color:var(--white);">Réserver & Personnaliser</a></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo"><i class="fa-solid fa-sun" style="color:var(--gold);"></i> <span class="gold">24</span> Signature</div>
+      <p>Le Luxe de Bien Manger.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/24signaturerdc" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://facebook.com/24signaturerdc" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://tiktok.com/@24signaturerdc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="menu.html">La Carte</a></li><li><a href="about.html">Notre Histoire</a></li><li><a href="gallery.html">Galerie</a></li></ul></div>
+    <div><h4>Horaires</h4><ul><li><a href="#">Lun-Ven : 11h-23h</a></li><li><a href="#">Sam : 10h-00h</a></li><li><a href="#">Dim : 10h-22h</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+243961030249"><i class="fa-solid fa-phone" style="margin-right:0.5rem; font-size:0.75rem;"></i>+243 961 030 249</a></li><li><a href="mailto:24Signaturerdc@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:0.5rem; font-size:0.75rem;"></i>24Signaturerdc@gmail.com</a></li><li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:0.5rem; font-size:0.75rem;"></i>Lingwala, Kinshasa</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>&copy; 2026 24 Signature. Tous droits réservés.</span><span>Conçu avec <i class="fa-solid fa-heart" style="color:var(--gold);"></i> à Kinshasa</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
